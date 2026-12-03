@@ -1,0 +1,12 @@
+/* old page bodies inside the v2 frame: same paper colour, v2 font, no double footer gap */
+body{background:var(--paper)}
+main{min-height:50vh}
+.page-head{padding-top:64px}
+.top nav a[aria-current]{background:none;color:#fff}
+.top nav a{padding:0}
+.top nav a.pill{padding:8px 16px;color:var(--ink)}
+.page-head .lead,.lead{color:var(--muted)}
+.sf-hero .lead,.game-hero.dark .lead{color:rgba(255,255,255,.85)}
+/* older page heads: same type as v2 */
+.page-head h1{font-size:clamp(36px,5vw,56px);line-height:1.08;font-weight:850;letter-spacing:-1px}
+.page-head .lead{font-size:19px;max-width:40em}
