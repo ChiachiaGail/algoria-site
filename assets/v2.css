@@ -78,7 +78,7 @@ section.band{padding:96px 0}
 /* studio */
 .studio{background:var(--ink);color:#fff}
 .studio .sec-head p{color:rgba(255,255,255,.7)}
-.name-story{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.name-story{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
 .formula{font-size:clamp(30px,4.4vw,52px);font-weight:850;letter-spacing:-1px;line-height:1.15}
 .formula .plus{color:var(--spark)}
 .formula .eq{color:var(--coral)}
