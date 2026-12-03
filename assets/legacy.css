@@ -10,3 +10,15 @@ main{min-height:50vh}
 /* older page heads: same type as v2 */
 .page-head h1{font-size:clamp(36px,5vw,56px);line-height:1.08;font-weight:850;letter-spacing:-1px}
 .page-head .lead{font-size:19px;max-width:40em}
+/* left-align body text with the page title: full-width wrap, readable line length inside */
+.wrap.narrow,.wrap.prose{max-width:var(--wrap)}
+.wrap.narrow>*,.wrap.prose>*{max-width:820px}
+/* legal pages: calmer, readable */
+.legal p,.legal li{font-size:16px;line-height:1.7;color:#383e52}
+.legal p{margin:0 0 .9em}
+.legal h2{font-size:26px;margin:48px 0 14px;letter-spacing:-.4px}
+.legal h3{font-size:19px;margin:28px 0 8px}
+.legal h4{font-size:16px;margin:22px 0 6px}
+.glance{margin:8px 0 36px}
+.toc{list-style:none;padding:16px 22px!important;margin:4px 0 20px;background:#fff;border-radius:14px;box-shadow:0 6px 20px rgba(20,27,56,.05)}
+.toc li{margin:.2em 0;font-weight:600;color:var(--text)}
